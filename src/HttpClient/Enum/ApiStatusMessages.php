@@ -4,6 +4,9 @@ declare(strict_types=1);
 
 namespace App\HttpClient\Enum;
 
+/**
+ * Всевозможные статусы ошибок от api и сообщения на них
+ */
 enum ApiStatusMessages: int
 {
     case BAD_REQUEST = 400;
