@@ -3,7 +3,6 @@
     "type": "project",
     "require": {
         "php": "^8.5",
-        "ext-pdo": "*",
         "guzzlehttp/guzzle": "^7.9"
     },
     "autoload": {
