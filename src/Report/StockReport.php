@@ -29,6 +29,11 @@ final readonly class StockReport
     ) {
     }
 
+    /**
+     * Создает и возвращает готовый инстанс с заполненными кредами клиента
+     *
+     * @return self
+     */
     public static function fromEnv(): self
     {
         $apiUrl = (string) getenv('API_BASE_URL');
